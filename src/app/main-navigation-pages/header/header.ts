@@ -9,7 +9,7 @@ import { ProductGrid } from "../../shared/product-grid/product-grid";
 
 @Component({
   selector: 'app-header',
-  imports: [SearchBar, Banner, ShopByGrid, HotDealGrid, ProductOfferCard, ProductWithSideDetai, ProductGrid],
+  imports: [SearchBar, Banner, ShopByGrid, HotDealGrid, ProductOfferCard, ProductGrid],
   templateUrl: './header.html',
   styleUrl: './header.css',
 })
