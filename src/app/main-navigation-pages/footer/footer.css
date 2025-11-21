@@ -1,0 +1,106 @@
+.main-footer {
+    background-color: #000;
+    color: #ccc; 
+    font-family: Arial, sans-serif;
+}
+
+.footer-title {
+    color: #fff; 
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+
+.footer-link {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-link.green-text {
+    color: #6ed042; 
+}
+
+.footer-link.green-text:hover {
+    color: #5aa63c;
+    text-decoration: underline;
+}
+
+.contact-col li {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.contact-col li span, .contact-col li a {
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+.footer-icon {
+    width: 20px; 
+    height: 20px;
+    margin-right: 10px;
+    filter: invert(70%); 
+}
+
+.customer-support-col .list-unstyled li {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.footer-bottom-bar {
+    background-color: #000;
+    border-top: 1px solid #333; 
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.copyright-text {
+    color: #888;
+}
+
+.bottom-links .footer-sub-link {
+    color: #888;
+    text-decoration: none;
+    white-space: nowrap; 
+}
+
+.bottom-links .footer-sub-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.bottom-links .separator {
+    color: #888;
+}
+
+.payment-icons {
+    height: 25px; 
+}
+
+.payment-icon-box {
+    width: 40px; 
+    height: 25px;
+    background-color: #333;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 575.98px) {
+    .customer-support-col .row {
+        flex-direction: column;
+    }
+}

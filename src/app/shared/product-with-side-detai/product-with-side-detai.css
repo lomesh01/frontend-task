@@ -1,0 +1,107 @@
+
+/* Container for the compact card, typically to center it or give it space */
+.compact-product-card-container {
+    /* background-color: #f8f9fa; Light background for the surrounding area */
+    padding: 20px;
+    display: flex;
+    justify-content: center; /* Center the card */
+    width: 100%;
+}
+
+/* Main card wrapper */
+.compact-product-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    display: flex; /* Use flexbox for horizontal layout */
+    overflow: hidden;
+    max-width: 450px; /* Adjust maximum width as needed */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Image section on the left */
+.image-section {
+    flex-shrink: 0; /* Prevent image from shrinking */
+    width: 150px; /* Fixed width for the image area */
+    height: 150px; /* Fixed height for 1:1 ratio */
+    position: relative;
+    background-color: #f8f8f8;
+    border-right: 1px solid #eee; /* Separator line */
+}
+
+.image-placeholder-compact {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.image-text-compact {
+    color: #ccc;
+    font-size: 0.8rem;
+    display: block;
+}
+
+.ratio-text-compact {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+/* Info section on the right */
+.info-section {
+    flex-grow: 1; /* Allow info section to take remaining space */
+    padding: 15px; /* Padding inside the info section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center content */
+}
+
+.product-title-compact {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+    line-height: 1.3;
+}
+
+.product-sku-compact {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.product-price-compact {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-seller-compact {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: auto; /* Pushes seller to the bottom if there's extra space */
+}
+
+.product-seller-compact a {
+    color: #6ed042; /* Green link for seller */
+    text-decoration: none;
+}
+
+.product-seller-compact a:hover {
+    text-decoration: underline;
+}
+
+/* Badge styling (similar to previous badges) */
+.new-badge {
+    background-color: #6ed042; /* Green color for 'New' */
+    color: #fff;
+    padding: 0.3em 0.6em;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 4px;
+    z-index: 10;
+}

@@ -1,0 +1,265 @@
+
+
+.product-listing-page {
+    background-color: #fff; /* White background for the main content area */
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+    border-radius: 8px; /* Slightly rounded corners for the main white block */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    margin: 20px auto; /* Center the whole content block */
+    max-width: 1300px; /* Max width to mimic the image */
+}
+
+/* --- Header Section --- */
+.page-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0;
+}
+
+.see-all-link {
+    color: #6ed042; /* Green color for "All" link */
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.nav-arrow {
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    color: #666;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nav-arrow:hover {
+    background-color: #e0e0e0;
+}
+
+/* --- Category Tabs --- */
+.category-tabs {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 25px !important;
+}
+
+.category-tab {
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.category-tab:hover {
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+.category-tab.active {
+    background-color: #e6ffe6; /* Light green background */
+    color: #6ed042; /* Green text */
+    font-weight: 600;
+}
+
+/* --- Product Cards --- */
+.product-card {
+    background-color: #fff;
+    border: 1px solid #eee; /* Light border for the cards */
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    height: 100%; /* Make all cards the same height in a row */
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.image-placeholder {
+    background-color: #f8f8f8;
+    height: 200px; /* Fixed height for image area */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.image-text-wrapper {
+    line-height: 1; /* Adjust line height for the text inside image placeholder */
+}
+
+.image-text {
+    color: #ccc;
+    font-size: 0.9rem;
+    display: block;
+}
+
+.ratio-text {
+    font-size: 2.5rem; /* Smaller ratio text */
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+.card-content {
+    flex-grow: 1; /* Allow content to take up remaining space */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Push seller to bottom if space allows */
+}
+
+.product-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-sku {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-price-with-old {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.old-price-inline {
+    font-size: 0.9rem;
+    color: #999;
+    text-decoration: line-through;
+    margin-left: 5px;
+    font-weight: normal;
+}
+
+.product-seller {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: auto; /* Push seller to bottom */
+}
+
+.product-seller a {
+    color: #6ed042; /* Green link for seller */
+    text-decoration: none;
+}
+
+.product-seller a:hover {
+    text-decoration: underline;
+}
+
+/* --- Badges --- */
+.badge {
+    padding: 0.4em 0.7em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 4px;
+    text-transform: uppercase;
+    z-index: 5; /* Ensure badges are on top */
+}
+
+.new-badge {
+    background-color: #6ed042; /* Green */
+    color: #fff;
+}
+
+.favorite-badge {
+    background-color: #ffd700; /* Gold/Yellow */
+    color: #333;
+}
+
+.discount-badge {
+    background-color: #ff6347; /* Tomato Red */
+    color: #fff;
+}
+
+.sold-out-badge {
+    background-color: #888; /* Gray */
+    color: #fff;
+}
+
+.product-card.sold-out .image-placeholder::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.7); /* Light overlay for sold out */
+    z-index: 2;
+}
+
+/* --- Interactive Card (Heart/Eye) --- */
+.interactive-card .card-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.action-btn {
+    background-color: #f0f0f0;
+    border: 1px solid #eee;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    padding: 0; /* Remove default padding */
+}
+
+.action-btn:hover {
+    background-color: #e0e0e0;
+    border-color: #ccc;
+}
+
+.action-btn img {
+    width: 16px; /* Smaller icons */
+    height: 16px;
+    filter: invert(30%); /* Make icons darker gray */
+}
+
+.add-to-cart-lg {
+    flex-grow: 1; /* Allow button to fill remaining space */
+    background-color: #6ed042;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart-lg:hover {
+    background-color: #5aa63c;
+}
+
+/* Ensure images from Icons8 are displayed */
+img[src*="icons8.com"] {
+    display: inline-block;
+}

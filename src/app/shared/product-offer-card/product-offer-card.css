@@ -1,0 +1,162 @@
+/* --- Container for Page Background --- */
+.horizontal-card-container {
+    /* background-color: #000; Dark background matching the image */
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Main Card Styling --- */
+.horizontal-product-card {
+    background-color: #fff;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    max-width: 800px; /* Max width for the horizontal card */
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Left Section (Image) --- */
+.image-col {
+    background-color: #f7f7f7;
+    min-height: 250px; /* Ensure minimum height on mobile */
+}
+
+.image-placeholder-horizontal {
+    padding: 20px;
+}
+
+.image-text-horizontal {
+    color: #ccc;
+    font-size: 1rem;
+    display: block;
+}
+
+.ratio-text-horizontal {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+.discount-badge {
+    background-color: #ff6347; /* Red/Orange discount color */
+    color: #fff;
+    padding: 0.3em 0.6em;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+/* --- Right Section (Content) --- */
+.content-col {
+    /* Ensures the column content aligns properly */
+    display: flex;
+    flex-direction: column;
+}
+
+.product-title-horizontal {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.4;
+}
+
+/* Price Display */
+.product-price-horizontal {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.old-price-horizontal {
+    font-size: 1rem;
+    color: #888;
+    text-decoration: line-through;
+}
+
+/* Stock & Progress */
+.stock-text-horizontal {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.product-progress-horizontal {
+    height: 8px; /* Slightly thicker progress bar */
+    border-radius: 4px;
+    background-color: #e0e0e0;
+}
+
+.product-progress-horizontal .progress-bar {
+    background-color: #6ed042; /* Green progress color */
+}
+
+/* Countdown Timer */
+.countdown-timer-horizontal {
+    align-items: center;
+    gap: 5px; /* Spacing between boxes and separators */
+}
+
+.timer-box-horizontal {
+    flex: 0 0 auto; /* Prevent flexing */
+    width: 45px; /* Fixed width for the box */
+    text-align: center;
+}
+
+.timer-box-horizontal .value {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #000;
+    padding: 6px 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer-box-horizontal .label {
+    color: #808080;
+    font-size: 0.75rem;
+    margin-top: 4px;
+}
+
+.timer-separator {
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: -15px; /* Adjust vertical alignment of separator */
+}
+
+/* Add to Cart Button */
+.btn-add-to-cart-horizontal {
+    background-color: #6ed042; /* Green color */
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    margin-top: auto; /* Push button to the bottom */
+    transition: background-color 0.2s;
+}
+
+.btn-add-to-cart-horizontal:hover {
+    background-color: #5aa63c;
+}
+
+/* --- Responsiveness: Stack on smaller screens (Bootstrap handles this, but custom adjustments ensure height) --- */
+@media (max-width: 575.98px) {
+    .image-col {
+        min-height: 200px; /* Reduced minimum height on extra small screens */
+    }
+    .horizontal-product-card {
+        max-width: 95%;
+    }
+    .image-placeholder-horizontal {
+        height: 200px; /* Fixed height when stacked */
+    }
+}

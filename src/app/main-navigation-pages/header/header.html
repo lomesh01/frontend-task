@@ -1,0 +1,165 @@
+<div class="search-section">
+    <header class="top-bar">
+        <div class="header-section">
+            <div class="social-links">
+                <img src="/assets/facebook.svg" alt="">
+                <img src="/assets/Group.svg" alt="">
+                <img src="/assets/x.svg" alt="">
+                <img src="/assets/mail.svg" alt="">
+            </div>
+
+            <div class="left-links">
+                <a href="#">Introduce</a>
+                <a href="#">Partner Incentives</a>
+                <a href="#">Promotion</a>
+                <a href="#">Contact</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </header>
+    <app-search-bar />
+</div>
+<header class="custom-header">
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid justify-content-center">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    
+                    <li class="nav-item category-dropdown-item me-4 me-lg-5">
+                        <a class="nav-link dropdown-toggle category-link" href="#" id="categoryDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="/assets/icons/list-category.svg" alt="Category Icon" class="category-icon me-2">
+                            Category
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="categoryDropdown">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Fashion</a></li>
+                            <li><a class="dropdown-item" href="#">Home Goods</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item me-4 d-none d-lg-block">
+                        <a class="nav-link custom-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item me-4 d-none d-lg-block">
+                        <a class="nav-link custom-link" href="#">New Product</a>
+                    </li>
+                    
+                    <li class="nav-item position-relative promotion-item me-4 d-none d-lg-block">
+                        <a class="nav-link custom-link promotion-link" href="#">Promotion</a>
+                        <span class="badge promotion-badge">HOT</span>
+                    </li>
+                    
+                    <li class="nav-item vertical-separator d-none d-lg-block mx-4"></li>
+
+                    <li class="nav-item me-4 d-none d-lg-block">
+                        <a class="nav-link custom-link" href="#">
+                              <img src="/assets/icons/track.svg" alt="Track Icon" class="category-icon me-2">
+                            Track Your Order</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="nav-link custom-link" href="#">
+                            <img src="/assets/icons/user.svg" alt="User Icon" class="category-icon me-2">
+                            Sign In / Register</a>
+                    </li>
+                    
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link custom-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link custom-link" href="#">New Product</a>
+                    </li>
+                    <li class="nav-item d-lg-none position-relative">
+                        <a class="nav-link custom-link promotion-link" href="#">Promotion</a>
+                        <span class="badge promotion-badge">HOT</span>
+                    </li>
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link custom-link" href="#">
+                             <img src="/assets/icons/track.svg" alt="Track Icon" class="category-icon me-2">
+                            Track Your Order</a>
+                        
+                    </li>
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link custom-link" href="#">
+                             <img src="/assets/icons/list-category.svg" alt="User Icon" class="category-icon me-2">
+                            Sign In / Register</a>
+                        
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<app-banner />
+<div class="container">
+    <div class="row ">
+        <div class="section-header">
+            <h4>Shop By Category</h4>
+            <a href="#" class="see-all">See All</a>
+        </div>
+        @for(itel of [1,2,3,4,5,6]; track itel){
+        <div class="col-xl-2 col-lg-2 col-md-4">
+            <app-shop-by-grid />
+        </div>
+        }
+    </div>
+</div>
+
+<div class="container">
+    <div class="row ">
+        @for(itel of [1,2]; track itel){
+        <div class="col-xl-6 col-md-12 mx-auto">
+            <app-hot-deal-grid />
+        </div>
+        }
+    </div>
+</div>
+
+<!-- Promo product Section -->
+<div class="container ">
+    <div class="d-flex justify-content-between mb-3">
+         <h4>Promo Products</h4>
+        <a class="text-success fw-bold">See All</a>
+    </div>
+    <div class="row g-4">
+        @for(item of [1,2]; track item){
+            <div class="col-12 col-md-6 col-lg-6">
+                <app-product-offer-card />
+            </div>
+        }
+       
+    </div>
+</div>
+
+<!-- banner section -->
+<div class="hero-banner-section d-flex align-items-center justify-content-center text-center">
+    <div class="hero-content">
+        <p class="new-product-label">New Product</p>
+        <h2 class="main-title">FASHIONABLE WALLETS</h2>
+        <h3 class="sub-headline">BIG GOOD SALE FOR HER</h3>
+        <button class="btn btn-order-now mt-4">Order Now</button>
+    </div>
+</div>
+<!-- section FOr Technology -->
+
+<div class="container ">
+    <app-product-grid />
+    <!-- <div class="d-flex justify-content-end mb-3">
+         
+        <a class="text-success fw-bold">See All</a>
+    </div>
+    <div class="row g-4">
+        @for(item of [1,2,3,4,5,6]; track item){
+            <div class="col-4 col-md-12 col-lg-4">
+                <app-product-with-side-detai />
+            </div>
+        }
+       
+    </div> -->
+</div>
